@@ -2,6 +2,12 @@
   "title": "Daily News",
   "books": [
     {
+      "id": "DailyNews_2026-12-20",
+      "title": "Daily News - Sun 20 Dec 2026",
+      "author": "760 KB",
+      "url": "https://raw.githubusercontent.com/news-guy/news-guy.github.io/main/DailyNews_2026-12-20.epub"
+    },
+    {
       "id": "DailyNews_2026-12-19",
       "title": "Daily News - Sat 19 Dec 2026",
       "author": "825 KB",
@@ -174,12 +180,6 @@
       "title": "Daily News - Sat 21 Nov 2026",
       "author": "789 KB",
       "url": "https://raw.githubusercontent.com/news-guy/news-guy.github.io/main/DailyNews_2026-11-21.epub"
-    },
-    {
-      "id": "DailyNews_2026-11-20",
-      "title": "Daily News - Fri 20 Nov 2026",
-      "author": "772 KB",
-      "url": "https://raw.githubusercontent.com/news-guy/news-guy.github.io/main/DailyNews_2026-11-20.epub"
     }
   ]
 }
